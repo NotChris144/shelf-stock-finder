@@ -1,5 +1,5 @@
 {
- "at": "2026-11-27",
+ "at": "2026-11-28",
  "source": "GSMArena",
  "sheets": {
   "apple|iphone11": {
@@ -955,6 +955,32 @@
    "act": 764,
    "nits": 998,
    "lufs": -29.8
+  },
+  "apple|iphoneduo": {
+   "n": "Apple iPhone Duo",
+   "id": 13804,
+   "y": 2026,
+   "scr": 7.6,
+   "mah": 4883,
+   "mp": 48,
+   "chip": "Apple A20 Pro",
+   "m": 9,
+   "pan": "OLED",
+   "hz": 120,
+   "res": "1878x2670",
+   "wl": 25,
+   "uw": 1,
+   "sf": 4,
+   "ram": [
+    12
+   ],
+   "g5": 1,
+   "ip": "IP68",
+   "nfc": 1,
+   "wt": 254,
+   "usbc": 1,
+   "os": "iOS 27.1",
+   "up": "iOS 27.2"
   },
   "apple|iphonese": {
    "n": "Apple iPhone SE",

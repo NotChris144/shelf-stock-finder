@@ -1,8 +1,7 @@
 {
- "day": "2026-11-27",
+ "day": "2026-11-28",
  "used": {
-  "day": 4,
-  "evening": 12
+  "day": 1
  },
  "fresh": [],
  "missed": {
@@ -153,7 +152,8 @@
   "motorola|motog8power": "2026-11-25",
   "google|pixel7pro": "2026-11-26",
   "honor|magic7pro": "2026-11-27",
-  "sony|xperia1vi": "2026-11-27"
+  "sony|xperia1vi": "2026-11-27",
+  "apple|iphoneduo": "2026-11-28"
  },
  "stocked": [
   "amazon|alexatablet8",
@@ -194,6 +194,7 @@
   "apple|iphone8",
   "apple|iphone8plus",
   "apple|iphoneair",
+  "apple|iphoneduo",
   "apple|iphonese2ndgen",
   "apple|iphonese3rdgen",
   "apple|iphonex",
@@ -237,7 +238,6 @@
   "samsung|galaxya25",
   "samsung|galaxya40",
   "samsung|galaxya52s",
-  "samsung|galaxya54",
   "samsung|galaxys10",
   "samsung|galaxys20fe",
   "samsung|galaxys20plus",
