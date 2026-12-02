@@ -1,7 +1,8 @@
 {
  "day": "2026-12-02",
  "used": {
-  "day": 3
+  "day": 3,
+  "evening": 2
  },
  "fresh": [],
  "missed": {
@@ -227,7 +228,6 @@
   "huawei|mediapadt310",
   "motorola|motog24",
   "motorola|motog37",
-  "oneplus|13",
   "oppo|a92020",
   "oppo|findx9",
   "redmi|13c",
