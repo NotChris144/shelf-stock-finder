@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30",
+ "at": "2026-12-02",
  "source": "GSMArena",
  "sheets": {
   "apple|iphone11": {
@@ -2241,6 +2241,32 @@
    "jack": 1,
    "wt": 189,
    "os": "Android 12"
+  },
+  "oppo|a92020": {
+   "n": "Oppo A9 (2020)",
+   "id": 9819,
+   "y": 2019,
+   "scr": 6.5,
+   "mah": 5000,
+   "mp": 48,
+   "chip": "Snapdragon 665",
+   "m": 9,
+   "pan": "LCD",
+   "res": "720x1600",
+   "w": 10,
+   "uw": 1,
+   "sf": 16,
+   "ram": [
+    4,
+    8
+   ],
+   "sd": 1,
+   "jack": 1,
+   "nfc": 1,
+   "wt": 195,
+   "usbc": 1,
+   "os": "Android 9.0 (Pie)",
+   "up": "Android 10"
   },
   "oppo|findx9": {
    "n": "Oppo Find X9",
