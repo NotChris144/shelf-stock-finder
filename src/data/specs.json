@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02",
+ "at": "2026-12-03",
  "source": "GSMArena",
  "sheets": {
   "apple|iphone11": {
@@ -3024,6 +3024,39 @@
    "nits": 800,
    "lufs": -27.5,
    "gb5": 2801
+  },
+  "samsung|galaxya53": {
+   "n": "Samsung Galaxy A53 5G",
+   "id": 11268,
+   "y": 2022,
+   "scr": 6.5,
+   "mah": 5000,
+   "mp": 64,
+   "chip": "Exynos 1280",
+   "m": 3,
+   "pan": "OLED",
+   "hz": 120,
+   "res": "1080x2400",
+   "w": 25,
+   "uw": 1,
+   "sf": 32,
+   "ram": [
+    4,
+    6,
+    8
+   ],
+   "g5": 1,
+   "ip": "IP67",
+   "sd": 1,
+   "nfc": 1,
+   "wt": 189,
+   "usbc": 1,
+   "os": "Android 12",
+   "up": "Android 16",
+   "end": 113,
+   "nits": 830,
+   "lufs": -26.5,
+   "gb5": 1891
   },
   "samsung|galaxya54": {
    "n": "Samsung Galaxy A54",
