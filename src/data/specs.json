@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03",
+ "at": "2026-12-04",
  "source": "GSMArena",
  "sheets": {
   "apple|iphone11": {
@@ -3804,6 +3804,34 @@
    "os": "Android 7.0 (Nougat)",
    "up": "Android 9.0 (Pie)",
    "end": 88
+  },
+  "samsung|galaxytabs11ultra": {
+   "n": "Samsung Galaxy Tab S11 Ultra",
+   "id": 14057,
+   "y": 2025,
+   "scr": 14.6,
+   "mah": 11600,
+   "mp": 13,
+   "chip": "Dimensity 9400+",
+   "m": 9,
+   "pan": "OLED",
+   "hz": 120,
+   "res": "1848x2960",
+   "w": 45,
+   "uw": 1,
+   "sf": 12,
+   "ram": [
+    12,
+    16
+   ],
+   "g5": 1,
+   "ip": "IP68",
+   "sd": 1,
+   "wt": 692,
+   "usbc": 1,
+   "os": "Android 16",
+   "act": 805,
+   "lufs": -20.9
   },
   "samsung|galaxyzflip3": {
    "n": "Samsung Galaxy Z Flip3 5G",
