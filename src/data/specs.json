@@ -2158,6 +2158,38 @@
    "lufs": -23.5,
    "gb6": 9278
   },
+  "oneplus|8pro": {
+   "n": "OnePlus 8 Pro",
+   "id": 9919,
+   "y": 2020,
+   "scr": 6.78,
+   "mah": 4510,
+   "mp": 48,
+   "chip": "Snapdragon 865 5G (7 nm+)",
+   "m": 4,
+   "pan": "OLED",
+   "hz": 120,
+   "res": "1440x3168",
+   "w": 30,
+   "wl": 30,
+   "uw": 1,
+   "tz": 3,
+   "sf": 16,
+   "ram": [
+    8,
+    12
+   ],
+   "g5": 1,
+   "ip": "IP68",
+   "nfc": 1,
+   "wt": 199,
+   "usbc": 1,
+   "os": "Android 10",
+   "up": "Android 13",
+   "end": 103,
+   "lufs": -23.5,
+   "gb5": 3374
+  },
   "oneplus|8t": {
    "n": "OnePlus 8T",
    "id": 10420,
