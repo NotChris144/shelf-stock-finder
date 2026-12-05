@@ -1,8 +1,7 @@
 {
- "day": "2026-12-04",
+ "day": "2026-12-05",
  "used": {
-  "day": 4,
-  "evening": 12
+  "day": 0
  },
  "fresh": [],
  "missed": {
@@ -166,7 +165,6 @@
  "stocked": [
   "amazon|alexatablet8",
   "amazon|fire7",
-  "amazon|kindlefirehd10",
   "amazon|kindlefirehdx",
   "amazon|tablet82026",
   "apple|iphone11",
@@ -218,7 +216,6 @@
   "google|pixel6pro",
   "google|pixel7",
   "google|pixel7pro",
-  "google|pixel8",
   "google|pixel8a",
   "google|pixel9pro",
   "honor|magic7lite",
@@ -245,7 +242,6 @@
   "samsung|galaxya25",
   "samsung|galaxya34",
   "samsung|galaxya35",
-  "samsung|galaxya40",
   "samsung|galaxya52s",
   "samsung|galaxys10",
   "samsung|galaxys20fe",
@@ -257,7 +253,6 @@
   "samsung|galaxys23plus",
   "samsung|galaxys23ultra",
   "samsung|galaxys24",
-  "samsung|galaxys24fe",
   "samsung|galaxys24ultra",
   "samsung|galaxys25",
   "samsung|galaxys25plus",
@@ -284,7 +279,6 @@
   "samsung|galaxyzfold6",
   "samsung|galaxyzfold7",
   "samsung|galaxyzfold8ultra",
-  "sony|xperia1vi",
-  "tcl|k70"
+  "sony|xperia1vi"
  ]
 }
