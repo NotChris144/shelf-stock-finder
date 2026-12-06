@@ -1,10 +1,11 @@
 {
- "day": "2026-12-05",
+ "day": "2026-12-06",
  "used": {
-  "day": 0,
-  "evening": 14
+  "day": 10
  },
- "fresh": [],
+ "fresh": [
+  "samsung|galaxytabs6lite"
+ ],
  "missed": {
   "motorola|motoe3rdgen": "2026-11-13",
   "samsung|taba": "2026-11-14",
@@ -165,7 +166,6 @@
  },
  "stocked": [
   "amazon|alexatablet8",
-  "amazon|fire7",
   "amazon|kindlefirehdx",
   "amazon|tablet82026",
   "apple|iphone11",
@@ -217,20 +217,18 @@
   "google|pixel6pro",
   "google|pixel7",
   "google|pixel7pro",
+  "google|pixel8",
   "google|pixel8a",
   "google|pixel9pro",
   "honor|magic7lite",
   "honor|magic7pro",
   "honor|magic8lite",
   "honor|magicv6",
-  "honor|x5cplus",
   "huawei|mate20x",
   "huawei|mediapadt310",
   "motorola|motog37",
   "oneplus|8pro",
   "oppo|findx9",
-  "redmi|13c",
-  "redmi|note13",
   "samsung|galaxya03core",
   "samsung|galaxya13",
   "samsung|galaxya14",
@@ -271,6 +269,7 @@
   "samsung|galaxytabs10ultra",
   "samsung|galaxytabs11ultra",
   "samsung|galaxytabs4",
+  "samsung|galaxytabs6lite",
   "samsung|galaxyzflip3",
   "samsung|galaxyzflip6",
   "samsung|galaxyzflip7",
