@@ -1,7 +1,8 @@
 {
  "day": "2026-12-06",
  "used": {
-  "day": 18
+  "day": 18,
+  "evening": 2
  },
  "fresh": [],
  "missed": {
