@@ -1,11 +1,9 @@
 {
  "day": "2026-12-06",
  "used": {
-  "day": 10
+  "day": 18
  },
- "fresh": [
-  "samsung|galaxytabs6lite"
- ],
+ "fresh": [],
  "missed": {
   "motorola|motoe3rdgen": "2026-11-13",
   "samsung|taba": "2026-11-14",
@@ -13,7 +11,8 @@
   "samsung|galaxytab3": "2026-11-16",
   "samsung|galaxytabs4": "2026-11-19",
   "google|pixel2": "2026-11-21",
-  "samsung|galaxytaba2019": "2026-11-25"
+  "samsung|galaxytaba2019": "2026-11-25",
+  "samsung|galaxytabs6lite": "2026-12-06"
  },
  "read": {
   "samsung|galaxya04e": "2026-11-13",
@@ -214,7 +213,6 @@
   "google|pixel11proxl",
   "google|pixel4a",
   "google|pixel6",
-  "google|pixel6pro",
   "google|pixel7",
   "google|pixel7pro",
   "google|pixel8",
