@@ -1,8 +1,7 @@
 {
- "day": "2026-12-06",
+ "day": "2026-12-07",
  "used": {
-  "day": 18,
-  "evening": 14
+  "evening": 5
  },
  "fresh": [],
  "missed": {
@@ -162,7 +161,8 @@
   "oppo|a92020": "2026-12-02",
   "samsung|galaxya53": "2026-12-03",
   "samsung|galaxytabs11ultra": "2026-12-04",
-  "oneplus|8pro": "2026-12-04"
+  "oneplus|8pro": "2026-12-04",
+  "samsung|galaxya51": "2026-12-07"
  },
  "stocked": [
   "amazon|alexatablet8",
@@ -225,19 +225,16 @@
   "huawei|mate20x",
   "huawei|mediapadt310",
   "motorola|motog37",
-  "oneplus|8pro",
-  "oppo|findx9",
   "samsung|galaxya03core",
   "samsung|galaxya13",
   "samsung|galaxya14",
-  "samsung|galaxya15",
   "samsung|galaxya16",
   "samsung|galaxya17",
-  "samsung|galaxya20e",
   "samsung|galaxya21s",
   "samsung|galaxya25",
   "samsung|galaxya34",
   "samsung|galaxya35",
+  "samsung|galaxya51",
   "samsung|galaxya52s",
   "samsung|galaxys10",
   "samsung|galaxys20fe",
@@ -259,7 +256,6 @@
   "samsung|galaxys7",
   "samsung|galaxytab3",
   "samsung|galaxytaba101",
-  "samsung|galaxytaba1012019",
   "samsung|galaxytaba105",
   "samsung|galaxytaba2019",
   "samsung|galaxytaba8",

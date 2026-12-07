@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04",
+ "at": "2026-12-07",
  "source": "GSMArena",
  "sheets": {
   "apple|iphone11": {
@@ -3022,6 +3022,37 @@
    "up": "Android 11",
    "end": 73,
    "nits": 548
+  },
+  "samsung|galaxya51": {
+   "n": "Samsung Galaxy A51",
+   "id": 9963,
+   "y": 2019,
+   "scr": 6.5,
+   "mah": 4000,
+   "mp": 48,
+   "chip": "Exynos 9611",
+   "m": 12,
+   "pan": "OLED",
+   "res": "1080x2400",
+   "w": 15,
+   "uw": 1,
+   "sf": 32,
+   "ram": [
+    4,
+    6,
+    8
+   ],
+   "sd": 1,
+   "jack": 1,
+   "nfc": 1,
+   "wt": 172,
+   "usbc": 1,
+   "os": "Android 10",
+   "up": "Android 13",
+   "end": 86,
+   "nits": 636,
+   "lufs": -28.6,
+   "gb5": 1294
   },
   "samsung|galaxya52s": {
    "n": "Samsung Galaxy A52s 5G",
