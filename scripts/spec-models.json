@@ -58,7 +58,10 @@
       "Galaxy S25 Plus",
       "Galaxy S5 Neo",
       "Galaxy A53",
-      "Galaxy A51"
+      "Galaxy A51",
+      "Galaxy S22 Ultra",
+      "Galaxy A03",
+      "Galaxy S7 Edge"
     ],
     "Apple": [
       "iPhone 12",
@@ -102,7 +105,8 @@
       "iPhone 7",
       "iPhone Air",
       "iPhone 11 Pro Max",
-      "iPhone Duo"
+      "iPhone Duo",
+      "iPhone 18 Pro Max"
     ],
     "Motorola": [
       "Edge 70",
@@ -112,7 +116,8 @@
       "Moto E 3rd Gen",
       "Moto G06",
       "Moto G37",
-      "Moto G8 Power"
+      "Moto G8 Power",
+      "Moto E6 Play"
     ],
     "Google": [
       "Pixel 11 Pro",
@@ -132,7 +137,8 @@
       "Pixel 8 Pro",
       "Pixel 7 Pro",
       "Pixel 8A",
-      "Pixel 10"
+      "Pixel 10",
+      "Pixel 10a"
     ],
     "Redmi": [
       "A7 Pro",
@@ -168,13 +174,19 @@
       "P Smart (2019)",
       "P10 Lite",
       "Mate 20X",
-      "Y6 (2018)"
+      "Y6 (2018)",
+      "P20 Pro",
+      "Nova 11",
+      "Nova Y61"
     ],
     "Sony": [
       "Xperia 1 VI"
     ],
     "Nokia": [
       "6.1"
+    ],
+    "HTC": [
+      "Desire 510"
     ]
   },
   "tablets": {
@@ -196,7 +208,8 @@
       "Galaxy Tab S9 FE 5G",
       "Tab A",
       "Galaxy Tab S4",
-      "Galaxy Tab A (2019)"
+      "Galaxy Tab A (2019)",
+      "Galaxy Tab A9+ 5G"
     ],
     "Amazon": [
       "Alexa Tablet 8",

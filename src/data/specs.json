@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08",
+ "at": "2026-12-15",
  "source": "GSMArena",
  "sheets": {
   "apple|iphone11": {
@@ -819,6 +819,37 @@
    "lufs": -26.5,
    "gb6": 12641
   },
+  "apple|iphone18promax": {
+   "n": "Apple iPhone 18 Pro Max",
+   "id": 14716,
+   "y": 2026,
+   "scr": 6.9,
+   "mah": 5391,
+   "mp": 48,
+   "chip": "Apple A20 Pro",
+   "m": 9,
+   "pan": "OLED",
+   "hz": 120,
+   "res": "1320x2868",
+   "wl": 25,
+   "uw": 1,
+   "tz": 4,
+   "sf": 18,
+   "ram": [
+    12
+   ],
+   "g5": 1,
+   "ip": "IP68",
+   "nfc": 1,
+   "wt": 249,
+   "usbc": 1,
+   "os": "iOS 27",
+   "up": "iOS 27.2",
+   "act": 1160,
+   "nits": 969,
+   "lufs": -25,
+   "gb6": 12794
+  },
   "apple|iphone4s": {
    "n": "Apple iPhone 4s",
    "id": 4212,
@@ -1189,6 +1220,37 @@
    "nits": 2030,
    "lufs": -25.7,
    "gb6": 5857
+  },
+  "google|pixel10a": {
+   "n": "Google Pixel 10a",
+   "id": 14474,
+   "y": 2026,
+   "scr": 6.3,
+   "mah": 5100,
+   "mp": 48,
+   "chip": "Google Tensor G4",
+   "m": 2,
+   "pan": "OLED",
+   "hz": 120,
+   "res": "1080x2424",
+   "w": 30,
+   "wl": 10,
+   "uw": 1,
+   "sf": 13,
+   "ram": [
+    8
+   ],
+   "g5": 1,
+   "ip": "IP68",
+   "nfc": 1,
+   "wt": 183,
+   "usbc": 1,
+   "os": "Android 16",
+   "up": "Android 17",
+   "act": 913,
+   "nits": 2169,
+   "lufs": -26.8,
+   "gb6": 4545
   },
   "google|pixel10pro": {
    "n": "Google Pixel 10 Pro",
@@ -1868,6 +1930,29 @@
    "lufs": -25.5,
    "gb5": 2519
   },
+  "huawei|nova11": {
+   "n": "Huawei nova 11",
+   "id": 12234,
+   "y": 2023,
+   "scr": 6.7,
+   "mah": 4500,
+   "mp": 50,
+   "chip": "Snapdragon 778G 4G",
+   "m": 4,
+   "pan": "OLED",
+   "hz": 120,
+   "res": "1084x2412",
+   "w": 66,
+   "uw": 1,
+   "sf": 60,
+   "ram": [
+    8
+   ],
+   "nfc": 1,
+   "wt": 168,
+   "usbc": 1,
+   "os": "HarmonyOS 3.0"
+  },
   "huawei|p10lite": {
    "n": "Huawei P10 Lite",
    "id": 8598,
@@ -1892,6 +1977,32 @@
    "os": "Android 7.0 (Nougat)",
    "up": "Android 8.0 (Oreo)",
    "end": 62
+  },
+  "huawei|p20pro": {
+   "n": "Huawei P20 Pro",
+   "id": 9106,
+   "y": 2018,
+   "scr": 6.1,
+   "mah": 4000,
+   "mp": 40,
+   "chip": "Kirin 970",
+   "m": 4,
+   "pan": "OLED",
+   "res": "1080x2240",
+   "w": 22.5,
+   "tz": 3,
+   "sf": 24,
+   "ram": [
+    6,
+    8
+   ],
+   "ip": "IP67",
+   "nfc": 1,
+   "wt": 180,
+   "usbc": 1,
+   "os": "Android 8.1 (Oreo)",
+   "up": "Android 10",
+   "end": 89
   },
   "huawei|psmart2019": {
    "n": "Huawei P smart 2019",
@@ -1968,6 +2079,26 @@
    "act": 816,
    "lufs": -24.2,
    "gb6": 4185
+  },
+  "motorola|motoe6play": {
+   "n": "Motorola Moto E6 Play",
+   "id": 9932,
+   "y": 2019,
+   "scr": 5.5,
+   "mah": 3000,
+   "mp": 13,
+   "chip": "MediaTek",
+   "m": 11,
+   "pan": "LCD",
+   "res": "720x1440",
+   "sf": 5,
+   "ram": [
+    2
+   ],
+   "sd": 1,
+   "jack": 1,
+   "wt": 140,
+   "os": "Android 9.0 (Pie)"
   },
   "motorola|motog06": {
    "n": "Motorola Moto G06",
@@ -2462,6 +2593,29 @@
    "lufs": -24,
    "gb5": 1968,
    "gb6": 1978
+  },
+  "samsung|galaxya03": {
+   "n": "Samsung Galaxy A03",
+   "id": 11244,
+   "y": 2021,
+   "scr": 6.5,
+   "mah": 5000,
+   "mp": 48,
+   "chip": "Unisoc T606",
+   "m": 11,
+   "pan": "LCD",
+   "res": "720x1600",
+   "sf": 5,
+   "ram": [
+    2,
+    3,
+    4
+   ],
+   "sd": 1,
+   "jack": 1,
+   "wt": 196,
+   "os": "Android 11",
+   "up": "Android 13"
   },
   "samsung|galaxya03core": {
    "n": "Samsung Galaxy A03 Core",
@@ -3363,6 +3517,39 @@
    "lufs": -26,
    "gb5": 3528
   },
+  "samsung|galaxys22ultra": {
+   "n": "Samsung Galaxy S22 Ultra 5G",
+   "id": 11251,
+   "y": 2022,
+   "scr": 6.8,
+   "mah": 5000,
+   "mp": 108,
+   "chip": "Exynos 2200",
+   "m": 2,
+   "pan": "OLED",
+   "hz": 120,
+   "res": "1440x3088",
+   "w": 45,
+   "wl": 15,
+   "uw": 1,
+   "tz": 10,
+   "sf": 40,
+   "ram": [
+    8,
+    12
+   ],
+   "g5": 1,
+   "ip": "IP68",
+   "nfc": 1,
+   "wt": 228,
+   "usbc": 1,
+   "os": "Android 12",
+   "up": "Android 16",
+   "end": 108,
+   "nits": 1266,
+   "lufs": -27.3,
+   "gb5": 3657
+  },
   "samsung|galaxys23": {
    "n": "Samsung Galaxy S23",
    "id": 12082,
@@ -3865,6 +4052,32 @@
    "os": "Android 6.0 (Marshmallow)",
    "up": "Android 8.0 (Oreo)",
    "end": 80
+  },
+  "samsung|galaxys7edge": {
+   "n": "Samsung Galaxy S7 edge",
+   "id": 7945,
+   "y": 2016,
+   "scr": 5.5,
+   "mah": 3600,
+   "mp": 12,
+   "chip": "Snapdragon 820",
+   "m": 3,
+   "pan": "OLED",
+   "res": "1440x2560",
+   "w": 15,
+   "wl": 0,
+   "sf": 5,
+   "ram": [
+    4
+   ],
+   "ip": "IP68",
+   "sd": 1,
+   "jack": 1,
+   "nfc": 1,
+   "wt": 157,
+   "os": "Android 6.0 (Marshmallow)",
+   "up": "Android 8.0 (Oreo)",
+   "end": 92
   },
   "samsung|galaxys8plus": {
    "n": "Samsung Galaxy S8+",
