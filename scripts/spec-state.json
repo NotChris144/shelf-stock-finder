@@ -1,18 +1,13 @@
 {
  "day": "2026-12-15",
  "used": {
-  "day": 10
+  "day": 17
  },
- "fresh": [
-  "htc|desire510",
-  "huawei|novay61",
-  "samsung|galaxytaba9plus5g",
-  "amazon|firehd8"
- ],
+ "fresh": [],
  "missed": {
   "motorola|motoe3rdgen": "2026-11-13",
   "samsung|taba": "2026-11-14",
-  "amazon|firehd8": "2026-11-14",
+  "amazon|firehd8": "2026-12-15",
   "samsung|galaxytab3": "2026-11-16",
   "samsung|galaxytabs4": "2026-11-19",
   "google|pixel2": "2026-11-21",
@@ -176,7 +171,10 @@
   "motorola|motoe6play": "2026-12-15",
   "google|pixel10a": "2026-12-15",
   "huawei|p20pro": "2026-12-15",
-  "huawei|nova11": "2026-12-15"
+  "huawei|nova11": "2026-12-15",
+  "huawei|novay61": "2026-12-15",
+  "htc|desire510": "2026-12-15",
+  "samsung|galaxytaba9plus5g": "2026-12-15"
  },
  "stocked": [
   "amazon|alexatablet8",
