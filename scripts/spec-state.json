@@ -1,12 +1,14 @@
 {
  "day": "2026-12-17",
  "used": {
-  "day": 12
+  "day": 20
  },
  "fresh": [
   "samsung|galaxytaba8",
   "samsung|galaxytaba1012019",
-  "samsung|galaxytaba11"
+  "samsung|galaxytaba11",
+  "sony|xperiae3",
+  "samsung|galaxyace"
  ],
  "missed": {
   "motorola|motoe3rdgen": "2026-12-15",
@@ -249,6 +251,7 @@
   "samsung|galaxya17",
   "samsung|galaxya25",
   "samsung|galaxya34",
+  "samsung|galaxyace",
   "samsung|galaxys10",
   "samsung|galaxys20fe",
   "samsung|galaxys20plus",
@@ -286,6 +289,7 @@
   "samsung|galaxyzfold6",
   "samsung|galaxyzfold7",
   "samsung|galaxyzfold8ultra",
-  "sony|xperia1vi"
+  "sony|xperia1vi",
+  "sony|xperiae3"
  ]
 }
