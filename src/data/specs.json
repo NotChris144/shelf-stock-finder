@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15",
+ "at": "2026-12-17",
  "source": "GSMArena",
  "sheets": {
   "apple|iphone11": {
@@ -4587,6 +4587,28 @@
    "nits": 1310,
    "lufs": -24.3,
    "gb6": 6119
+  },
+  "sony|xperiae3": {
+   "n": "Sony Xperia E3",
+   "id": 6634,
+   "y": 2014,
+   "scr": 4.5,
+   "mah": 2330,
+   "mp": 5,
+   "chip": "-2 Snapdragon 400",
+   "m": 9,
+   "pan": "LCD",
+   "res": "480x854",
+   "ram": [
+    1
+   ],
+   "sd": 1,
+   "jack": 1,
+   "nfc": 1,
+   "wt": 143.8,
+   "os": "Android 4.4.2 (KitKat)",
+   "up": "Android 4.4.4 (KitKat)",
+   "end": 75
   },
   "tcl|605": {
    "n": "TCL 605",
