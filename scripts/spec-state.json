@@ -1,11 +1,12 @@
 {
  "day": "2026-12-17",
  "used": {
-  "day": 10
+  "day": 12
  },
  "fresh": [
   "samsung|galaxytaba8",
-  "samsung|galaxytaba1012019"
+  "samsung|galaxytaba1012019",
+  "samsung|galaxytaba11"
  ],
  "missed": {
   "motorola|motoe3rdgen": "2026-12-15",
@@ -272,6 +273,7 @@
   "samsung|galaxytaba101",
   "samsung|galaxytaba1012019",
   "samsung|galaxytaba105",
+  "samsung|galaxytaba11",
   "samsung|galaxytaba2019",
   "samsung|galaxytaba8",
   "samsung|galaxytaba9",
