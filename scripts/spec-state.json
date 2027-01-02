@@ -1,7 +1,8 @@
 {
  "day": "2027-01-02",
  "used": {
-  "day": 16
+  "day": 16,
+  "evening": 2
  },
  "fresh": [
   "samsung|galaxytaba8",
